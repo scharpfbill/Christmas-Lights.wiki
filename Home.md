@@ -52,15 +52,15 @@ The code has two components. The C++ program that runs on the Arduino.  It reads
 under construction
 
 ### 3.2) Arduino
-/* 
- *  W. Scharpf, 16July 2022
- *  This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
- *  Used here are the WWS2811 leds. They come in groups of 50, here are call LED strings
- *  
- *  There are three versions of this program:
- *  1) Echos the data from the file on the SD drive to the Serial Port. Runs only once, in the setup section.
- *  2) Doesn't echo data to the Serial port. Runs only once, in the setup section.
- *  3) Loops, Runs in the loop section.
+
+   W. Scharpf, 16July 2022
+   This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
+   Used here are the WWS2811 leds. They come in groups of 50, here are call LED strings
+   
+   There are three versions of this program:
+   1) Echos the data from the file on the SD drive to the Serial Port. Runs only once, in the setup section.
+   2) Doesn't echo data to the Serial port. Runs only once, in the setup section.
+   3) Loops, Runs in the loop section.
 
 Some notes:
  - Required to use a Arduino with larger sram or ram.  the ARDUINO UNO memory is too small.  Can't run both the SD card and LED Libs.
@@ -76,7 +76,7 @@ Some notes:
     - ASCII Character[9 to 458]
       -  Led1-R LED1-G LED1-B Led2-R LED2-G LED2-B ... Led458-R LED458-G LED458-B 
     - ASCII Character [459 to 462] "|" and CR LF
-*/
+
 
 ### 4) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
