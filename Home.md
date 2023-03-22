@@ -43,15 +43,22 @@ Qnty - Description
  
 
 
-### 3) The Code
-The code has two components. The C++ program that runs on the Arduino.  It reads the SD card and controls the individual LEDs. The second program(s), written in Matlab, generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python.
+### 3) The Code and Process
+The code has two components. The C++ program that runs on the Arduino.  It reads the SD card and controls the individual LEDs. The second program(s), written in Matlab, generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python. Here there are a few programs/scripts to run that will generate the text file along with the process to load and update the SD card.  There are also naming conventions to consider.  
 
-### 3.1) Matlab
+### 3.1) Process:
+1. a
+2. b
 
-### 3.2) Python
+
+
+### 3.2) Matlab
+
+
+### 3.3) Python
 under construction
 
-### 3.2) Arduino
+### 3.4) Arduino
 
    W. Scharpf, 16July 2022. 
    This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
