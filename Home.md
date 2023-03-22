@@ -63,7 +63,7 @@ under construction
    3) Loops, Runs in the loop section.
 
 Some notes:
- - Required to use a Arduino with larger sram or ram.  the ARDUINO UNO memory is too small.  Can't run both the SD card and LED Libs.
+ - Required to use a Arduino with larger sram or ram. The ARDUINO UNO memory is too small.  It can't run both the SD card and LED Libraries.
  - For some reason, There is about 500 character max per read call. I had to buffer per string.  
  - The SD card format:
     - Each line defines the LED intensity.
