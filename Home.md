@@ -90,7 +90,7 @@ Some notes:
     - ASCII Character [6 to 7] are the string number.  Used by this script
     - ASCII Character [8] should be a colon, ':'.  
     - ASCII Character[9 to 458]
-      - Led1-R LED1-G LED1-B Led2-R LED2-G LED2-B ... Led458-R LED458-G LED458-B 
+      - LED1-R LED1-G LED1-B LED2-R LED2-G LED2-B ... LED458-R LED458-G LED458-B 
       - For each LED, the intensity is a 0 to 255 uint8, in %3i format
       - For each LED, there are three uint8 for Red, Green and Blue
     - ASCII Character [459 to 462] "|" and CR LF
