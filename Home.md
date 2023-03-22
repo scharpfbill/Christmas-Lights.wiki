@@ -68,14 +68,14 @@ Some notes:
  - the SD card format:
     - Each line defines the LED intensity.
     - each line defines an individual string (1 to 7) 
-    - [0 to 5] are the line number.  Not used in the Arduino script
-    - [6 to 7] are the string number.  Used by this script
-    - [8] should be a colon, ':'.  
+    - ASCII Character [0 to 5] are the line number.  Not used in the Arduino script
+    - ASCII Character [6 to 7] are the string number.  Used by this script
+    - ASCII Character [8] should be a colon, ':'.  
     - for each LED, the intensity is a 0 to 255 uint8, in %3i format
     - for each LED, there are three uint8 for Red, Green and Blue
-    - [9 to 458]
+    - ASCII Character[9 to 458]
       -  Led1-R LED1-G LED1-B Led2-R LED2-G LED2-B ... Led458-R LED458-G LED458-B 
-    - [459 to 462] "|" and CR LF
+    - ASCII Character [459 to 462] "|" and CR LF
 */
 
 ### 4) Videos
