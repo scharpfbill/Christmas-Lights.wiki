@@ -44,10 +44,12 @@ Qnty - Description
 
 
 ### 3) The Code and Process
-The code has two components. The C++ program that runs on the Arduino.  It reads the SD card and controls the individual LEDs. The second program(s), written in Matlab, generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python. Here there are a few programs/scripts to run that will generate the text file along with the process to load and update the SD card.  There are also naming conventions to consider.  
+The code has two components. The C++ program that runs on the Arduino.  It reads the SD card and controls the individual LEDs. The second program(s), written in Matlab, generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python. Here there are a few programs/scripts to run that will generate the text file along with the process to load and update the SD card. 
 
 ### 3.1) Process:
-1. a
+1. Generate the LED table, LED_loc.xlsx. Place the file in a directory: LEDlocations/LEDLoc_YYYYMMDD/, version control by date with in the folder name. The spread sheet is a record of the location of each LED. following format:
+<img width="654" alt="image" src="https://user-images.githubusercontent.com/50158819/226801545-c922f969-2524-4f9c-9839-9eccff064293.png">
+
 2. b
 
 
