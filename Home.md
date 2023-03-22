@@ -16,7 +16,7 @@ Figure showing a more detail electrical wiring diagram: https://drive.google.com
 
 ### 2) Parts list
 
-### 3) Code
+### 3) The Code
 
 ### 3.1) Matlab
 
