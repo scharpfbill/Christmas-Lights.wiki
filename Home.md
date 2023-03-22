@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=TvlpIojusBE
 ### 1) Description
 Build an electronic box that will control a programable set of LEDs.  Each LED's color and intensity is programed via an Arduino controller.  The intensity, color and timing information is provided via a text file placed on an SD card.  The Arduino reads the text file and address each LED individually. Each line in the file addresses one time step.  Each time step is approximately 0.05 seconds.
 
-Figure showing the overall block diagram: 
+Figure showing the overall block diagram:
 <img width="526" alt="Screenshot 2023-03-19 at 6 06 10 PM" src="https://user-images.githubusercontent.com/50158819/226785821-ff99d297-7c56-40c5-a432-ea4332995e54.png">
 
 
