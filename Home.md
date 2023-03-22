@@ -74,7 +74,7 @@ Some notes:
     - for each LED, the intensity is a 0 to 255 uint8, in %3i format
     - for each LED, there are three uint8 for Red, Green and Blue
     - [9 to 458]
-      - <Led1 R><LED1 G><LED1 B><Led2 R><LED2 G><LED2 B>...<Led458 R><LED458 G><LED458 B>
+      -  Led1-R LED1-G LED1-B Led2-R LED2-G LED2-B ... Led458-R LED458-G LED458-B 
     - [459 to 462] "|" and CR LF
 */
 
