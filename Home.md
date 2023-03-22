@@ -44,7 +44,7 @@ Qnty - Description
 
 
 ### 3) The Code
-The code has two components. The Arduino C++ that reads the SD card and controls the LEDs.  the second, written in Mat alb that generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python.
+The code has two components. The Arduino C++ that reads the SD card and controls the LEDs. The second, written in Matlab that generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python.
 
 ### 3.1) Matlab
 
