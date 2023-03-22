@@ -65,7 +65,7 @@ under construction
 Some notes:
  - Required to use a Arduino with larger sram or ram.  the ARDUINO UNO memory is too small.  Can't run both the SD card and LED Libs.
  - For some reason, There is about 500 character max per read call. I had to buffer per string.  
- - the SD card format:
+ - The SD card format:
     - Each line defines the LED intensity.
     - each line defines an individual string (1 to 7) 
     - ASCII Character [0 to 5] are the line number.  Not used in the Arduino script
