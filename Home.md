@@ -27,16 +27,17 @@ Figure showing a more detail electrical wiring diagram:
 It is important to run heaver cord parallel to the led string. Otehrwise the voltage/power (5V) will drop as more strings are added.  The parallel power keeps the voltage at 5V. 
 
 ### 2) Parts list
-Quantity ---- Description 
-1, ---------- Adafruit Data logging Shield
+Quantity - Description 
 
-1, ---------- Makerele Grey outdoor Electrical Box, Weatherproof, 11x7.5x5"
+1, ------- Adafruit Data logging Shield
 
-1, ---------- Arduino Mega 2560 Rev3, 
+1, ------- Makerele Grey outdoor Electrical Box, Weatherproof, 11x7.5x5"
 
-1, ---------- Alitove 5V 60A, 300W Power supply
+1, ------- Arduino Mega 2560 Rev3, 
 
-7, ---------- Alitove WS2811 RGB LED Pixel Individually Addressable
+1, ------- Alitove 5V 60A, 300W Power supply
+
+7, ------- Alitove WS2811 RGB LED Pixel Individually Addressable
 
  
 
