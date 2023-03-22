@@ -19,9 +19,12 @@ Figure showing the overall block diagram:
 Figure showing the electronics mounded in a weather proof box:
 <img width="638" alt="Screenshot 2023-03-19 at 6 50 22 PM" src="https://user-images.githubusercontent.com/50158819/226785572-5a46eb76-7609-43a5-849d-59f82d2971bc.png">
 
+
+
 Figure showing a more detail electrical wiring diagram: 
 <img width="864" alt="Screenshot 2023-03-19 at 7 04 58 PM" src="https://user-images.githubusercontent.com/50158819/226785268-e3080951-3466-4034-8e91-8dd7a31bd126.png">
 
+It is important to run heaver cord parallel to the led string.  The voltage/power (5V) drops as more strings are added.  The parallel power keeps the voltage at 5V. 
 
 ### 2) Parts list
 
