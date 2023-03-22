@@ -53,7 +53,7 @@ under construction
 
 ### 3.2) Arduino
 
-   W. Scharpf, 16July 2022
+   W. Scharpf, 16July 2022. 
    This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
    Used here are the WWS2811 leds. They come in groups of 50, here are call LED strings
    
