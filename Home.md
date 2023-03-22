@@ -49,8 +49,34 @@ The code has two components. The Arduino C++ that reads the SD card and controls
 ### 3.1) Matlab
 
 ### 3.2) Python
+under construction
 
 ### 3.2) Arduino
+/* 
+ *  W. Scharpf, 16July 2022
+ *  This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
+ *  Used here are the WWS2811 leds. They come in groups of 50, here are call LED strings
+ *  
+ *  There are three versions of this program:
+ *  1) Echos the data from the file on the SD drive to the Serial Port. Runs only once, in the setup section.
+ *  2) Doesn't echo data to the Serial port. Runs only once, in the setup section.
+ *  3) Loops, Runs in the loop section.
+
+Some notes:
+ - Required to use a Arduino with larger sram or ram.  the ARDUINO UNO memory is too small.  Can't run both the SD card and LED Libs.
+ - For some reason, There is about 500 character max per read call. I had to buffer per string.  
+ - the SD card format:
+    - Each line defines the LED intensity.
+    - each line defines an individual string (1 to 7) 
+    - [0 to 5] are the line number.  Not used in the Arduino script
+    - [6 to 7] are the string number.  Used by this script
+    - [8] should be a colon, ':'.  
+    - for each LED, the intensity is a 0 to 255 uint8, in %3i format
+    - for each LED, there are three uint8 for Red, Green and Blue
+    - [9 to 458]
+      - <Led1 R><LED1 G><LED1 B><Led2 R><LED2 G><LED2 B>...<Led458 R><LED458 G><LED458 B>
+    - [459 to 462] "|" and CR LF
+*/
 
 ### 4) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
