@@ -1,5 +1,6 @@
 # Welcome to the Christmas-Lights wiki!
 
+William Scharpf, December 2022
 
 ***
 
