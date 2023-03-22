@@ -1,6 +1,8 @@
 # Welcome to the Christmas-Lights wiki!
 
 
+***
+
 
 This Matt Parker youtube video inspired me to build this Christmas-Light system: 
 https://www.youtube.com/watch?v=TvlpIojusBE
@@ -8,11 +10,15 @@ https://www.youtube.com/watch?v=TvlpIojusBE
 ### 1) Description
 Build an electronic box that will control a programable set of LEDs.  Each LED's color and intensity is programed via an Arduino controller.  The intensity, color and timing information is provided via a text file placed on an SD card.  The Arduino reads the text file and address each LED individually. Each line in the file addresses one time step.  Each time step is approximately 0.05 seconds.
 
-Figure showing the overall block diagram: https://drive.google.com/file/d/1-z7wk2jW7Ltt0naAtqEEY7oOgiuAiD1Q/view?usp=sharing
+Figure showing the overall block diagram: 
 
-Figure showing the electronics mounded in a weather proof box: https://drive.google.com/file/d/1jROrZhLl7pzhNg9OqlE0kWNYDVhR_o6A/view?usp=sharing
 
-Figure showing a more detail electrical wiring diagram: https://drive.google.com/file/d/1IhR2FHkiONgzNDTCyCA2ath2ZGtbCxGE/view?usp=sharing
+Figure showing the electronics mounded in a weather proof box:
+<img width="638" alt="Screenshot 2023-03-19 at 6 50 22 PM" src="https://user-images.githubusercontent.com/50158819/226785572-5a46eb76-7609-43a5-849d-59f82d2971bc.png">
+
+Figure showing a more detail electrical wiring diagram: 
+<img width="864" alt="Screenshot 2023-03-19 at 7 04 58 PM" src="https://user-images.githubusercontent.com/50158819/226785268-e3080951-3466-4034-8e91-8dd7a31bd126.png">
+
 
 ### 2) Parts list
 
