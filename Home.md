@@ -25,7 +25,7 @@ Figure showing the electronics mounded in a weather proof box:
 Figure showing a more detail electrical wiring diagram: 
 <img width="864" alt="Screenshot 2023-03-19 at 7 04 58 PM" src="https://user-images.githubusercontent.com/50158819/226785268-e3080951-3466-4034-8e91-8dd7a31bd126.png">
 
-It is important to run heaver cord parallel to the led string. Otherwise the voltage/power (5V) will drop as more strings are added.  The parallel power keeps the voltage at 5V. 
+It is important to run heaver cord parallel to the led string. Otherwise the voltage/power (5V) will drop as more strings are added.  The parallel cable/power keeps the voltage at 5V. 
 
 ### 2) Parts list
 Qnty - Description 
