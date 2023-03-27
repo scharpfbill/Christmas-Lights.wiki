@@ -96,5 +96,8 @@ Some notes:
     - ASCII Character [459 to 462] "|" and CR LF
 
 
-### 4) Videos
+### 4) Patterns
+Below is described the different patterns of lights
+
+### 5) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
