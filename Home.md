@@ -60,11 +60,12 @@ The Spread Sheet has the following format:
 <img width="654" alt="image" src="https://user-images.githubusercontent.com/50158819/226801545-c922f969-2524-4f9c-9839-9eccff064293.png">
 
 2. b
+(under construction)
 
 
 
 ### 3.2) Matlab
-
+(under construction)
 
 ### 3.3) Python
 under construction
@@ -98,6 +99,7 @@ Some notes:
 
 ### 4) Patterns
 Below is described the different patterns of lights
+(under construction)
 
 ### 5) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
