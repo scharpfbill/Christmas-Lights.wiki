@@ -102,16 +102,16 @@ Below is described the different patterns of lights
 (under construction)
 
 MovingRing                  
-spin                        
+Spin                        
 On1attime
 CandyCain                   
 On1attime5times             
-updown       
-xflow                       
+Updown       
+Xflow                       
 Rotate                      
-yflow                       
-zflowFast                   
-bubbles                    
+Yflow                       
+ZflowFast                   
+Bubbles                    
 
 ### 5) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
