@@ -62,16 +62,20 @@ The Spread Sheet has the following format:
 ### 3.3) Matlab
 
 The code that generates the data file for the SD card is in 4 parts
-1. MakeTimingTable_FName.m
-   * Multiple files, each file contains algorithm for a particle pattern
-   * Reads in the location file
-   * generate the timing file, defining whick LED as a function of time.
+1. ChristmasTreeProject.m
+  * Parent script that call the various other scripts.
 
-2. MakeSDFile.m
+2. MakeTimingTable_FName.m
+  * Multiple files, each file contains algorithm for a particle pattern.
+  * Reads in the location file.
+  * Generate the timing file, defining whick LED as a function of time.
 
-3. ChristmasTreeProject.m
-  * Parent script that call the various other scripts
+3. MakeSDFile.m
+  * 
 
+4. MergeSDFiles_main.m
+  * Calles function MergeSDFiles_2files_fade.m
+  * Merge all the SD files into one, fading between each pattern.  
 
 ### 3.4) Python
 under construction
