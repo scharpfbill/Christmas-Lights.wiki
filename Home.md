@@ -50,6 +50,7 @@ The code has two components. The C++ program that runs on the Arduino.  It reads
 * Create a LEDLocation spread sheet (File containing locations of all the LEDs.
 * Run a script/program that reads the LEDlocation data, used some algrythm via a script or program that generates a table of LEDs as a function of time. 
 * Run a Script that combines timeing tables into one table
+* Copy the file to the SD card and place it in the Arduino
 
 ### 3.2) LED Location table:
 1. Generate the LED location table: LED_loc.xlsx. The spread sheet is a record of the location of each LED. It is located in a directory: LEDlocations/LEDLoc_YYYYMMDD/. Used a type of version control by date within the folder name.  
