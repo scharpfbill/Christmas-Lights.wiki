@@ -61,8 +61,7 @@ The Spread Sheet has the following format:
 <img width="654" alt="image" src="https://user-images.githubusercontent.com/50158819/226801545-c922f969-2524-4f9c-9839-9eccff064293.png">
 
 ### 3.3) Matlab
-
-The code that generates the data file for the SD card is in 4 parts
+These matlab script was intended as a work in progress. The code that generates the data file for the SD card is in 4 parts.  
 1. ChristmasTreeProject.m
  * Parent script that call the various other scripts.
 
