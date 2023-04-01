@@ -46,12 +46,12 @@ Qnty - Description
 ### 3) The Code and Process
 The code has two components. The C++ program that runs on the Arduino.  It reads the SD card and controls the individual LEDs. The second program(s), written in Matlab, generates the text file placed on the SD card. In the future the MATLAB code will be rewritten in Python. Here there are a few programs/scripts to run that will generate the text file along with the process to load and update the SD card. 
 
-Flow:
+### 3.1) Flow:
 * Create a LEDLocation spread sheet (File containing locations of all the LEDs.
 * Run a script/program that reads the LEDlocation data, used some algrythm via a script or program that generates a table of LEDs as a function of time. 
 * Run a Script that combines timeing tables into one table
 
-### 3.1) LED Location table:
+### 3.2) LED Location table:
 1. Generate the LED location table: LED_loc.xlsx. The spread sheet is a record of the location of each LED. It is located in a directory: LEDlocations/LEDLoc_YYYYMMDD/. Used a type of version control by date within the folder name.  
 
 For now I generated the table by measuring each LED, by hand, with a ruler. All units are in inches. the orgin is at the base of hte tree at the pole.  We tested the location file by running a timing-file the moves a reg-green line either up/down or side to side.  look for errors in the location.  Then updated the LEDlocation file.
@@ -59,15 +59,10 @@ For now I generated the table by measuring each LED, by hand, with a ruler. All 
 The Spread Sheet has the following format:
 <img width="654" alt="image" src="https://user-images.githubusercontent.com/50158819/226801545-c922f969-2524-4f9c-9839-9eccff064293.png">
 
-2. b
+### 3.3) Matlab
 (under construction)
 
-
-
-### 3.2) Matlab
-(under construction)
-
-### 3.3) Python
+### 3.4) Python
 under construction
 
 ### 3.4) Arduino
