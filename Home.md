@@ -60,7 +60,19 @@ The Spread Sheet has the following format:
 <img width="654" alt="image" src="https://user-images.githubusercontent.com/50158819/226801545-c922f969-2524-4f9c-9839-9eccff064293.png">
 
 ### 3.3) Matlab
-(under construction)
+
+The code that generates the data file for the SD card is in 4 parts
+1. MakeTimingTable_FName.m
+** Multiple files, each file contains algorithm for a particle pattern
+* Reads in the location file
+* generate the timing file, defining whick LED as a function of time.
+
+
+MakeSDFile.m
+
+ChristmasTreeProject.m
+Parent script that call the various other scripts
+
 
 ### 3.4) Python
 under construction
