@@ -101,5 +101,10 @@ Some notes:
 Below is described the different patterns of lights
 (under construction)
 
+MovingRing1                 spin                        On1attime
+CandyCain                   On1attime5times             updown       
+xflow                       Rotate                      yflow                       
+zflowFast                   bubbles                    
+
 ### 5) Videos
 https://drive.google.com/file/d/10SDHHNf3692HQeR4Inw5E0dojnHXRFFh/view?usp=sharing
