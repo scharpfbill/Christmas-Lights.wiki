@@ -68,13 +68,13 @@ The code that generates the data file for the SD card is in 4 parts
 2. MakeTimingTable_FName.m
   * Multiple files, each file contains algorithm for a particle pattern.
   * Reads in the location file.
-  * Generate the timing file, defining whick LED as a function of time.
+  * Generate the timing file, defining which LED as a function of time.
 
 3. MakeSDFile.m
   * Take the timing table, in a matlab format and write it as a text file.
 
 4. MergeSDFiles_main.m
-  * Calles function MergeSDFiles_2files_fade.m
+  * Calls function MergeSDFiles_2files_fade.m
   * Merge all the SD files into one, fading between each pattern.  
 
 ### 3.4) Python
@@ -84,7 +84,7 @@ under construction
 
    W. Scharpf, 16July 2022. 
    This script reads data from an SD card then tells which LED to light.  At teach time step all LEDs are defined.
-   Used here are the WWS2811 leds. They come in groups of 50, here are call LED strings
+   Used here are the WWS2811 LEDs. They come in groups of 50, here are call LED strings
    
    There are three versions of this program:
    1) Echos the data from the file on the SD drive to the Serial Port. Runs only once, in the setup section.
