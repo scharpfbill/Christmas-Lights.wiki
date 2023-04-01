@@ -71,7 +71,7 @@ The code that generates the data file for the SD card is in 4 parts
   * Generate the timing file, defining whick LED as a function of time.
 
 3. MakeSDFile.m
-  * 
+  * Take the timing table, in a matlab format and write it as a text file.
 
 4. MergeSDFiles_main.m
   * Calles function MergeSDFiles_2files_fade.m
