@@ -63,15 +63,14 @@ The Spread Sheet has the following format:
 
 The code that generates the data file for the SD card is in 4 parts
 1. MakeTimingTable_FName.m
-** Multiple files, each file contains algorithm for a particle pattern
-* Reads in the location file
-* generate the timing file, defining whick LED as a function of time.
+   * Multiple files, each file contains algorithm for a particle pattern
+   * Reads in the location file
+   * generate the timing file, defining whick LED as a function of time.
 
+2. MakeSDFile.m
 
-MakeSDFile.m
-
-ChristmasTreeProject.m
-Parent script that call the various other scripts
+3. ChristmasTreeProject.m
+  * Parent script that call the various other scripts
 
 
 ### 3.4) Python
